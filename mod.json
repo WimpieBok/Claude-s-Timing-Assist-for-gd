@@ -1,0 +1,14 @@
+{
+    "geode": "6.2.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "yourname.timing-assist",
+    "name": "Timing Assist",
+    "version": "v1.2.0",
+    "developer": "yourname",
+    "description": "Moves a too-early click or release to the first frame that survives."
+}
