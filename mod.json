@@ -6,9 +6,9 @@
         "mac": "2.2091",
         "ios": "2.2091"
     },
-    "id": "yourname.timing-assist",
+    "id": "fernandezzs.timing-assist",
     "name": "Timing Assist",
     "version": "v1.2.0",
-    "developer": "yourname",
+    "developer": "Fernandezzs",
     "description": "Moves a too-early click or release to the first frame that survives."
 }
